@@ -1,0 +1,46 @@
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+::-webkit-scrollbar-thumb {
+  background: #f97316;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ea580c;
+}
+
+/* Smooth Transitions */
+.faq-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease, padding 0.35s ease;
+}
+.faq-item.active .faq-content {
+  max-height: 200px;
+}
+.faq-item.active .faq-icon {
+  transform: rotate(45deg);
+}
+
+/* Modal Animation */
+#signupModal.show {
+  display: flex;
+  animation: fadeIn 0.25s ease forwards;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Subtle Pulse on Hero Badge */
+@keyframes softGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.3); }
+  50% { box-shadow: 0 0 18px 2px rgba(249, 115, 22, 0.5); }
+}
+.glow-badge {
+  animation: softGlow 3s infinite;
+}

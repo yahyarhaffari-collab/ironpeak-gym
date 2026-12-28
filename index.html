@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IronPeak Gym | Build Your Strength</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <style>body { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-zinc-950 text-white antialiased">
+
+  <!-- Navbar -->
+  <header class="fixed w-full top-0 z-40 bg-zinc-950/90 backdrop-blur border-b border-zinc-800">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="text-2xl font-black tracking-tight uppercase">
+        Iron<span class="text-orange-500">Peak</span>
+      </a>
+      <nav class="hidden md:flex space-x-7 text-sm font-semibold text-zinc-300">
+        <a href="#programs" class="hover:text-orange-500 transition">Programs</a>
+        <a href="#schedule" class="hover:text-orange-500 transition">Schedule</a>
+        <a href="#bmi" class="hover:text-orange-500 transition">BMI Tool</a>
+        <a href="#pricing" class="hover:text-orange-500 transition">Pricing</a>
+        <a href="#faq" class="hover:text-orange-500 transition">FAQ</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button onclick="openModal('7-Day Free Trial')" class="hidden sm:inline-block bg-orange-500 hover:bg-orange-600 text-zinc-950 font-bold text-sm px-5 py-2.5 rounded-lg transition">
+          Join Now
+        </button>
+        <button id="mobileMenuBtn" class="md:hidden p-2 text-zinc-300 hover:text-white border border-zinc-800 rounded-lg">
+          ☰
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-zinc-950 border-t border-zinc-800 px-6 py-4 space-y-3 text-sm font-semibold">
+      <a href="#programs" class="block text-zinc-300 hover:text-orange-500">Programs</a>
+      <a href="#schedule" class="block text-zinc-300 hover:text-orange-500">Schedule</a>
+      <a href="#bmi" class="block text-zinc-300 hover:text-orange-500">BMI Tool</a>
+      <a href="#pricing" class="block text-zinc-300 hover:text-orange-500">Pricing</a>
+      <a href="#faq" class="block text-zinc-300 hover:text-orange-500">FAQ</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="pt-36 pb-24 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="glow-badge inline-block bg-orange-500/10 text-orange-400 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-5">
+          Train Harder. Live Stronger.
+        </span>
+        <h1 class="text-5xl md:text-6xl font-black leading-tight mb-6">
+          Forge Your <span class="text-orange-500">Strongest</span> Body Today
+        </h1>
+        <p class="text-zinc-400 text-lg mb-8 leading-relaxed">
+          Modern equipment, certified strength coaches, and a high-energy community built to help you hit your personal records.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <button onclick="openModal('7-Day Free Trial')" class="bg-orange-500 hover:bg-orange-600 text-zinc-950 font-bold px-7 py-3.5 rounded-xl transition">
+            Start 7-Day Free Trial
+          </button>
+          <a href="#schedule" class="border border-zinc-700 hover:border-orange-500 text-white font-semibold px-7 py-3.5 rounded-xl transition">
+            Class Schedule
+          </a>
+        </div>
+        <div class="mt-10 flex gap-10 border-t border-zinc-800 pt-6">
+          <div><p class="text-3xl font-black">1.2K+</p><p class="text-xs text-zinc-400 uppercase tracking-wider">Active Members</p></div>
+          <div><p class="text-3xl font-black">15+</p><p class="text-xs text-zinc-400 uppercase tracking-wider">Pro Coaches</p></div>
+          <div><p class="text-3xl font-black">24/7</p><p class="text-xs text-zinc-400 uppercase tracking-wider">Gym Access</p></div>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1000&q=80" alt="Gym Workout" class="rounded-2xl shadow-2xl border border-zinc-800 w-full object-cover h-[450px]" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section id="programs" class="py-24 px-6 bg-zinc-900/50 border-t border-zinc-800">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl md:text-4xl font-black mb-3">Training <span class="text-orange-500">Programs</span></h2>
+        <p class="text-zinc-400">Structured plans designed for beginners, athletes, and everyone in between.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-zinc-900 border border-zinc-800 p-8 rounded-2xl hover:border-orange-500/60 transition">
+          <div class="text-3xl mb-4">🏋️</div>
+          <h3 class="text-xl font-bold mb-3">Strength & Hypertrophy</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed">Progressive overload routines with free weights, racks, and machines to build lean muscle and raw power.</p>
+        </div>
+        <div class="bg-zinc-900 border border-zinc-800 p-8 rounded-2xl hover:border-orange-500/60 transition">
+          <div class="text-3xl mb-4">⚡</div>
+          <h3 class="text-xl font-bold mb-3">HIIT & Conditioning</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed">High-intensity metabolic circuits to torch calories, boost endurance, and sharpen athletic performance.</p>
+        </div>
+        <div class="bg-zinc-900 border border-zinc-800 p-8 rounded-2xl hover:border-orange-500/60 transition">
+          <div class="text-3xl mb-4">🎯</div>
+          <h3 class="text-xl font-bold mb-3">1-on-1 Coaching</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed">Custom workout programming, form checks, and nutrition guidance tailored directly to your goals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Schedule -->
+  <section id="schedule" class="py-24 px-6 border-t border-zinc-800">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl md:text-4xl font-black mb-3">Weekly <span class="text-orange-500">Schedule</span></h2>
+        <p class="text-zinc-400 mb-6">Filter by category and reserve your spot.</p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <button data-filter="all" class="schedule-filter bg-orange-500 text-zinc-950 font-bold text-sm px-5 py-2 rounded-full transition">All</button>
+          <button data-filter="strength" class="schedule-filter bg-zinc-900 text-zinc-300 border border-zinc-800 font-semibold text-sm px-5 py-2 rounded-full transition">Strength</button>
+          <button data-filter="hiit" class="schedule-filter bg-zinc-900 text-zinc-300 border border-zinc-800 font-semibold text-sm px-5 py-2 rounded-full transition">HIIT</button>
+          <button data-filter="yoga" class="schedule-filter bg-zinc-900 text-zinc-300 border border-zinc-800 font-semibold text-sm px-5 py-2 rounded-full transition">Recovery</button>
+        </div>
+      </div>
+      <div id="scheduleGrid" class="space-y-4"></div>
+    </div>
+  </section>
+
+  <!-- BMI Calculator -->
+  <section id="bmi" class="py-24 px-6 bg-zinc-900/50 border-t border-zinc-800">
+    <div class="max-w-2xl mx-auto bg-zinc-900 border border-zinc-800 p-8 md:p-10 rounded-2xl">
+      <div class="text-center mb-8">
+        <h2 class="text-3xl font-black mb-2">Interactive <span class="text-orange-500">BMI Calculator</span></h2>
+        <p class="text-zinc-400 text-sm">Check your Body Mass Index and get an instant program recommendation.</p>
+      </div>
+      <form id="bmiForm" class="grid sm:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-xs font-bold uppercase text-zinc-400 mb-2">Weight (kg)</label>
+          <input id="weightInput" type="number" required placeholder="e.g. 75" class="w-full bg-zinc-950 border border-zinc-700 rounded-xl px-4 py-3 text-white focus:border-orange-500 outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold uppercase text-zinc-400 mb-2">Height (cm)</label>
+          <input id="heightInput" type="number" required placeholder="e.g. 178" class="w-full bg-zinc-950 border border-zinc-700 rounded-xl px-4 py-3 text-white focus:border-orange-500 outline-none" />
+        </div>
+        <button type="submit" class="sm:col-span-2 bg-orange-500 hover:bg-orange-600 text-zinc-950 font-bold py-3.5 rounded-xl transition mt-2">
+          Calculate My BMI
+        </button>
+      </form>
+      <div id="bmiResult" class="hidden mt-6 p-5 bg-zinc-950 border border-zinc-800 rounded-xl text-center"></div>
+    </div>
+  </section>
+
+  <!-- Pricing with Toggle -->
+  <section id="pricing" class="py-24 px-6 border-t border-zinc-800">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-black mb-4">Simple <span class="text-orange-500">Membership</span> Plans</h2>
+        <div class="inline-flex items-center gap-3 text-sm font-semibold">
+          <span class="text-zinc-300">Monthly</span>
+          <label class="relative inline-flex items-center cursor-pointer">
+            <input id="billingToggle" type="checkbox" class="sr-only peer" />
+            <div class="w-12 h-6 bg-zinc-800 rounded-full peer peer-checked:bg-orange-500 after:content-[''] after:absolute after:top-1 after:left-1 after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:after:translate-x-6"></div>
+          </label>
+          <span class="text-zinc-300">Yearly <span class="text-orange-400 text-xs">(Save 20%)</span></span>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-zinc-900 border border-zinc-800 p-8 rounded-2xl flex flex-col">
+          <h3 class="text-lg font-bold mb-2">Starter</h3>
+          <p class="text-4xl font-black mb-6">$<span data-monthly="29" data-yearly="23">29</span><span class="text-sm font-normal text-zinc-400">/mo</span></p>
+          <ul class="space-y-3 text-sm text-zinc-300 mb-8 flex-1">
+            <li>✓ Full gym floor access</li>
+            <li>✓ Locker room & showers</li>
+            <li>✓ Open 6 AM – 10 PM</li>
+          </ul>
+          <button onclick="openModal('Starter Plan')" class="w-full py-3 rounded-xl border border-zinc-700 hover:border-orange-500 font-semibold transition">Choose Starter</button>
+        </div>
+        <div class="bg-zinc-900 border-2 border-orange-500 p-8 rounded-2xl flex flex-col relative">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-orange-500 text-zinc-950 text-xs font-black uppercase px-3 py-1 rounded-full">Most Popular</span>
+          <h3 class="text-lg font-bold mb-2">Pro Athlete</h3>
+          <p class="text-4xl font-black mb-6">$<span data-monthly="49" data-yearly="39">49</span><span class="text-sm font-normal text-zinc-400">/mo</span></p>
+          <ul class="space-y-3 text-sm text-zinc-300 mb-8 flex-1">
+            <li>✓ 24/7 gym access</li>
+            <li>✓ Unlimited HIIT classes</li>
+            <li>✓ Monthly body scan</li>
+            <li>✓ Free guest pass (2x/mo)</li>
+          </ul>
+          <button onclick="openModal('Pro Athlete Plan')" class="w-full py-3 rounded-xl bg-orange-500 hover:bg-orange-600 text-zinc-950 font-bold transition">Choose Pro</button>
+        </div>
+        <div class="bg-zinc-900 border border-zinc-800 p-8 rounded-2xl flex flex-col">
+          <h3 class="text-lg font-bold mb-2">Elite Coaching</h3>
+          <p class="text-4xl font-black mb-6">$<span data-monthly="99" data-yearly="79">99</span><span class="text-sm font-normal text-zinc-400">/mo</span></p>
+          <ul class="space-y-3 text-sm text-zinc-300 mb-8 flex-1">
+            <li>✓ Everything in Pro</li>
+            <li>✓ 4x 1-on-1 PT sessions</li>
+            <li>✓ Custom nutrition plan</li>
+            <li>✓ Priority coach support</li>
+          </ul>
+          <button onclick="openModal('Elite Coaching Plan')" class="w-full py-3 rounded-xl border border-zinc-700 hover:border-orange-500 font-semibold transition">Choose Elite</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion -->
+  <section id="faq" class="py-24 px-6 bg-zinc-900/50 border-t border-zinc-800">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-3xl font-black text-center mb-10">Frequently Asked <span class="text-orange-500">Questions</span></h2>
+      <div class="space-y-4">
+        <div class="faq-item bg-zinc-900 border border-zinc-800 rounded-xl px-6 py-4">
+          <button class="faq-trigger w-full flex items-center justify-between text-left font-bold">
+            <span>Can I cancel my membership anytime?</span>
+            <span class="faq-icon text-orange-500 text-xl transition-transform">+</span>
+          </button>
+          <div class="faq-content text-zinc-400 text-sm">
+            <p class="pt-3">Yes, there are no long-term lock-in contracts. You can pause or cancel before your next billing cycle.</p>
+          </div>
+        </div>
+        <div class="faq-item bg-zinc-900 border border-zinc-800 rounded-xl px-6 py-4">
+          <button class="faq-trigger w-full flex items-center justify-between text-left font-bold">
+            <span>Is the 7-day free trial really free?</span>
+            <span class="faq-icon text-orange-500 text-xl transition-transform">+</span>
+          </button>
+          <div class="faq-content text-zinc-400 text-sm">
+            <p class="pt-3">100% free with full access to gym equipment and group classes. No credit card required upfront.</p>
+          </div>
+        </div>
+        <div class="faq-item bg-zinc-900 border border-zinc-800 rounded-xl px-6 py-4">
+          <button class="faq-trigger w-full flex items-center justify-between text-left font-bold">
+            <span>Do you offer personal training for beginners?</span>
+            <span class="faq-icon text-orange-500 text-xl transition-transform">+</span>
+          </button>
+          <div class="faq-content text-zinc-400 text-sm">
+            <p class="pt-3">Absolutely. Our coaches build progressive plans starting from foundational form and mobility.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 px-6 bg-zinc-950 border-t border-zinc-800">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <div>
+        <p class="text-xl font-black uppercase">Iron<span class="text-orange-500">Peak</span> Gym</p>
+        <p class="text-sm text-zinc-400 mt-1">Concept Demo Project built by Yahya Rhaffari</p>
+      </div>
+      <div class="text-sm text-zinc-500">© 2026 IronPeak Gym. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Signup Modal -->
+  <div id="signupModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm items-center justify-center p-4">
+    <div class="bg-zinc-900 border border-zinc-800 w-full max-w-md rounded-2xl p-8 relative">
+      <button id="closeModalBtn" class="absolute top-4 right-4 text-zinc-400 hover:text-white text-xl">✕</button>
+      <h3 class="text-2xl font-black mb-1">Get Started</h3>
+      <p class="text-sm text-orange-400 font-semibold mb-6">Selected: <span id="modalPlanTitle"></span></p>
+      <form id="modalForm" class="space-y-4">
+        <input id="memberName" type="text" required placeholder="Full Name" class="w-full bg-zinc-950 border border-zinc-700 rounded-xl px-4 py-3 text-white focus:border-orange-500 outline-none" />
+        <input type="email" required placeholder="Email Address" class="w-full bg-zinc-950 border border-zinc-700 rounded-xl px-4 py-3 text-white focus:border-orange-500 outline-none" />
+        <button type="submit" class="w-full bg-orange-500 hover:bg-orange-600 text-zinc-950 font-bold py-3 rounded-xl transition">
+          Confirm Request
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
